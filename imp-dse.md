@@ -1,0 +1,69 @@
+# Immpressum/Datenschutzerklärung für die App
+# "Komm! BibelVersZiehen"
+
+## Anbieter:
+Paul Dyla
+Goethestr. 20
+68753 Waghäusel
++49 (0)xxxxxxxxxx
+E-Mail: pad.gmmkm@gmail.com
+### Definition personenbezogene Daten:
+Personenebezogene Daten sind folgende Daten die über ihre Person gespeichert werden können.
+z.B.:
+⦁	Name des Nutzers
+⦁	E-Mail-Adresse des Nutzers
+⦁	IP-Adresse
+⦁	Standortdaten
+⦁	Gerätekennungen
+⦁	Mac-Adressen
+⦁	SIM-Kartennummer
+⦁	Filme, Fotos, Audioaufnahmen
+⦁	Gesundheitsdaten
+⦁	Fingerabdrücke
+Definition App-Berechtigungen bei Android-Systemen:
+App-Berechtigungen sind Berechtigungen die die App nutzt um den vollen Funktionsumfang der App zu gewährleisten.
+z.B.:
+⦁	Standort
+⦁	Telefon
+⦁	Kalender
+⦁	SMS
+⦁	Speicher
+⦁	Kontakte
+⦁	Mikrofon
+Ihre Verwendung der App bei personenbezogenen Daten:
+Wir erheben keine personenbezogene Daten Ihrer Person. 
+Beim Herunterladen der App aus dem Google Play Store werden notwendige Informationen über Sie an den Play Store übertragen.
+Diese sind z.B:
+⦁	Nutzername
+⦁	E-Mail Adresse und Kundennummer Ihres Accounts
+⦁	Zeitpunkt des Downloads
+⦁	etc.
+Seien Sie sich bewusst, dass wenn Sie eine App aus dem Google Play Store herunterladen, Google Nutzungsinformationen zu analytischen Zwecken im Zusammenhang der App über Sie speichert. Diese kann dann der Entwickler, im Zusammenhang der App, auch zu analytischen Zwecken nutzen. 
+Folgende Daten werden von Google z.B. erhoben, die der Anbieter der App einsehen kann:
+⦁	Installationen
+⦁	Deinstallationen
+⦁	Bewertungen
+⦁	Abstürze
+⦁	generierter Umsatz
+⦁	Länderinformationen
+⦁	Geräteinformationen
+⦁	Sprache
+⦁	Android-Versionen des Geräts
+⦁	App-Version
+Auf diese Datenerhebung von Google, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. Wir verarbeiten diese bereitgestellten Daten, so wie es im Google Play Store dem Entwickler zu analytischen Zwecken angeboten wird. Wir geben diese Daten auch nicht an Dritte weiter.
+Ihre Verwendung der App bei personenbezogenen Daten durch App-Berechtigungen:
+Es sind keine App-Berechtigungen für die Nutzung der App notwendig.
+Werbung:
+Die App verwendet keine Werbung.
+Änderungen der Datenschutzerklärung:
+Änderungen sind dem Anbieter vorbehalten, sobald es dafür notwendig sein sollte. Bei Datenschutzfragen erreichen Sie uns unter der oben genannten Adresse des Anbieters.
+Hinweis zur Datenschutzerklärung:
+Datenschutzerklärung erstellt nach den Vorgaben aus § 13 TMG. Bei Fehlern in der Datenschutzerklärung, melden Sie sich bitte beim Anbieter.
+
+
+
+
+
+
+
+
