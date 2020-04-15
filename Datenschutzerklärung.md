@@ -1,1 +1,4 @@
-Welcome to the projectbvz wiki!
+Meine Datenschutzerklräung
+
+Test
+Test
