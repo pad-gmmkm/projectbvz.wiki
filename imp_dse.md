@@ -37,6 +37,7 @@ z.B.:
 *	Mikrofon
 ## Ihre Verwendung der App bei personenbezogenen Daten:
 Wir erheben _keine personenbezogene Daten_ Ihrer Person. 
+
 Beim Herunterladen der App aus dem Google Play Store, werden notwendige Informationen über Sie an den Google Play Store übertragen.
 Diese sind z.B:
 *	Nutzername
