@@ -65,7 +65,7 @@ Auf diese Datenerhebung von Google, haben wir keinen Einfluss und sind dafür au
 ## Ihre Verwendung der App bei personenbezogenen Daten durch App-Berechtigungen:
 Es sind _keine App-Berechtigungen_ für die Nutzung der App notwendig.
 ## Datenrecht / Widerspruchsrecht:
-Wir erheben _keine personenbezogene Daten_ Ihrer Person. Sie können jederzeit der Nutzung der App widersprechen.
+Sie können jederzeit der Nutzung der App widersprechen.
 
 Auf die Datenerhebung von Google bzw. dem Google Play Store, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. 
 ## Werbung:
