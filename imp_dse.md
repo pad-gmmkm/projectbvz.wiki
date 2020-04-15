@@ -1,4 +1,4 @@
-# Immpressum/Datenschutzerklärung für die App
+# Immpressum / Datenschutzerklärung für die App
 # "Komm! BibelVersZiehen"
 
 
