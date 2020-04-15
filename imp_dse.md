@@ -61,8 +61,10 @@ Folgende Daten werden von Google z.B. erhoben, die der Anbieter im Zusammenhang 
 Auf diese Datenerhebung von Google, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. Wir verarbeiten diese bereitgestellten Daten, so wie es im Google Play Store dem Entwickler zu analytischen Zwecken angeboten wird. Wir geben diese Daten auch nicht an Dritte weiter.
 ## Ihre Verwendung der App bei personenbezogenen Daten durch App-Berechtigungen:
 Es sind _keine App-Berechtigungen_ für die Nutzung der App notwendig.
-## Widerspruchsrecht:
-Da wir _keine personenbezogenen Daten_ von Ihrer Person erheben, können Sie auch keinen Widerspruch bei uns erheben.
+## Datenrecht/Widerspruchsrecht:
+Wir erheben keine personenbezogene Daten Ihrer Person. 
+
+Auf Die Datenerhebung von Google, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. 
 ## Werbung:
 Die App verwendet keine Werbung.
 ## Änderungen der Datenschutzerklärung:
