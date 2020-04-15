@@ -1,5 +1,4 @@
-# Immpressum / Datenschutzerklärung für die App
-# "Komm! BibelVersZiehen"
+# Immpressum / Datenschutzerklärung für die App "Komm! BibelVersZiehen"
 
 
 ## Anbieter:
