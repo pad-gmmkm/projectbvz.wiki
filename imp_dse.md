@@ -25,6 +25,7 @@ z.B.:
 *	Filme, Fotos, Audioaufnahmen
 *	Gesundheitsdaten
 *	Fingerabdrücke
+*	etc.
 ## Definition App-Berechtigungen bei Android-Systemen:
 App-Berechtigungen, sind Berechtigungen die, die App nutzt, um den vollen Funktionsumfang der App zu gewährleisten.
 z.B.:
@@ -35,6 +36,7 @@ z.B.:
 *	Speicher
 *	Kontakte
 *	Mikrofon
+*	etc.
 ## Ihre Verwendung der App bei personenbezogenen Daten:
 Wir erheben _keine personenbezogene Daten_ Ihrer Person. 
 
@@ -57,12 +59,13 @@ Folgende Daten werden von Google z.B. erhoben, die der Anbieter im Zusammenhang 
 *	Sprache
 *	Android-Versionen des Geräts
 *	App-Version
+*	etc.
 
 Auf diese Datenerhebung von Google, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. Wir verarbeiten diese bereitgestellten Daten, so wie es im Google Play Store dem Entwickler zu analytischen Zwecken angeboten wird. Wir geben diese Daten auch nicht an Dritte weiter.
 ## Ihre Verwendung der App bei personenbezogenen Daten durch App-Berechtigungen:
 Es sind _keine App-Berechtigungen_ für die Nutzung der App notwendig.
 ## Datenrecht/Widerspruchsrecht:
-Wir erheben keine personenbezogene Daten Ihrer Person. 
+Wir erheben _keine personenbezogene Daten_ Ihrer Person. 
 
 Auf die Datenerhebung von Google bzw. dem Google Play Store, haben wir keinen Einfluss und sind dafür auch nicht verantwortlich. 
 ## Werbung:
