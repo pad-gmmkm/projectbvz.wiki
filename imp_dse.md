@@ -1,4 +1,5 @@
 Um auf das Impressum bzw. die Datenschutzerklärung für die App "Komm! BibelVersZiehen" zu kommen, scrollen sie bitte herunter. 
+
 [Link: Impressum/Datenschutzerklärung "Komm! BibelVersZiehen"](https://github.com/pad-gmmkm/projectbvz/wiki/imp_dse#immpressum--datenschutzerkl%C3%A4rung-f%C3%BCr-die-app-komm-bibelversziehen)
 
 # Haftungsauschluss
