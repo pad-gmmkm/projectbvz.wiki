@@ -1,4 +1,4 @@
-Um auf das Impressum bzw. die Datenschutzerklärung für die App "Komm! BibelVersZiehen"" zu kommen, scrollen sie bitte herunter.
+Um auf das Impressum bzw. die Datenschutzerklärung für die App "Komm! BibelVersZiehen" zu kommen, scrollen sie bitte herunter.
 
 # Haftungsauschluss
 
