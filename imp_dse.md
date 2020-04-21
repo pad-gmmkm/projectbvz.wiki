@@ -1,3 +1,5 @@
+Für das Immpressum / Datenschutzerklärung für die App "Komm! BibelVersZiehen" bitte runter scrollen.
+
 # Haftungsauschluss
 
 Zu github.com: GitHub ist ein Onlinedienst, der Software-Entwicklungsprojekte von Nutzern auf seinen Servern bereitstellt. GitHub,  hat seinen Sitz in San Francisco in den USA.
