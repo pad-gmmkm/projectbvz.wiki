@@ -22,8 +22,6 @@ Auf den Inhalt der Links haben wir keinen Einfluss, hier ist sind ausschließlic
 
 Im Fall das GitHub mit der Zeit sich als unangemessene Darstellung einer Datenschutzerklärung zeigt, werden wir unsere Informationen bezüglich der App, auf eine andere Website darstellen.
 
-Wir übernehmen keine Haftung für entstandene Schäden, die durch die Nutzung dieser Website entstanden sein könnten.
-
 ## Definition personenbezogene Daten:
 Personenebezogene Daten sind folgende Daten die über ihre Person gespeichert werden können.
 z.B.:
