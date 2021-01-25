@@ -12,7 +12,7 @@ Auf den Inhalt der Links haben wir keinen Einfluss, hier ist sind ausschließlic
 
 Im Fall das GitHub mit der Zeit sich als unangemessene Darstellung einer Datenschutzerklärung zeigt, werden wir unsere Informationen bezüglich der App, auf eine andere Website darstellen.
 
-# Immpressum / Datenschutzerklärung für die App "Komm! BibelVersZiehen"
+# Impressum / Datenschutzerklärung für die App "Komm! BibelVersZiehen"
 
 
 ## Anbieter:
